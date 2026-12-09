@@ -1,0 +1,92 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "NG",
+  "name": "Nigeria"
+ },
+ "at": "2026-12-09T07:55:47Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 91342,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 13924,
+   "bytes": 899761,
+   "south": 4.2934,
+   "north": 5.5467
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 13177,
+   "bytes": 899733,
+   "south": 5.5466,
+   "north": 6.5118
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 13569,
+   "bytes": 899734,
+   "south": 6.5118,
+   "north": 7.3757
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 13927,
+   "bytes": 899763,
+   "south": 7.3757,
+   "north": 8.8347
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 13407,
+   "bytes": 899767,
+   "south": 8.8348,
+   "north": 10.023
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 13283,
+   "bytes": 899780,
+   "south": 10.0229,
+   "north": 11.9194
+  },
+  {
+   "file": "places/part-0007.json",
+   "count": 10055,
+   "bytes": 668001,
+   "south": 11.9193,
+   "north": 14.0218
+  }
+ ],
+ "bytes": 6066539,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 22965,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 14332,
+    "bytes": 899790,
+    "south": 4.27,
+    "north": 11.8707
+   },
+   {
+    "file": "cities/part-0002.json",
+    "count": 8633,
+    "bytes": 563972,
+    "south": 11.8708,
+    "north": 13.8878
+   }
+  ],
+  "bytes": 1463762
+ },
+ "repository": "civic-perks-osm-ng",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
