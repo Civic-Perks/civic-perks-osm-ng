@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":12.05,"west":12.09,"north":12.06,"east":12.1},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/666825113",12.05295,12.09941,"area to be digitized","landuse/residential"],["node/3667892777",12.05302,12.09843,"","amenity/marketplace"]]}

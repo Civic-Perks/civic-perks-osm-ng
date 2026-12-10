@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":11.48,"west":4.1,"north":11.49,"east":4.11},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7910233507",11.48787,4.10258,"PHC Kalial","amenity/doctors"],["way/847741625",11.48789,4.10265,"","amenity/hospital"]]}

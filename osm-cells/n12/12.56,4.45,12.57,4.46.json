@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":12.56,"west":4.45,"north":12.57,"east":4.46},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/849204417",12.56026,4.45283,"","healthcare/yes"],["node/7922990518",12.56031,4.45277,"PHC Gwabare","amenity/doctors"]]}

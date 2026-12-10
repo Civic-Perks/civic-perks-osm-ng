@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":12.34,"west":8.22,"north":12.35,"east":8.23},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2929399575",12.34553,8.22098,"Waire Health Post","amenity/hospital"],["way/289391458",12.34554,8.22097,"","amenity/hospital"]]}

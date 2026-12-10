@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":9.54,"west":11.66,"north":9.55,"east":11.67},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9085780969",9.54132,11.66175,"","amenity/bicycle_parking"],["node/7882199969",9.54345,11.66574,"Lassin Health Clinic","healthcare/primary"]]}

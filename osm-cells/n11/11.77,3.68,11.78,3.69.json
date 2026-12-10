@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":11.77,"west":3.68,"north":11.78,"east":3.69},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7923011444",11.77493,3.68581,"PHC Tungar Sule","amenity/doctors"],["way/849207092",11.77499,3.68574,"","healthcare/yes"]]}

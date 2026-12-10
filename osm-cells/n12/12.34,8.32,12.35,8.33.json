@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":12.34,"west":8.32,"north":12.35,"east":8.33},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2929137256",12.34688,8.3289,"Tofawa Health Post","amenity/hospital"],["way/289366993",12.34688,8.3289,"","amenity/hospital"]]}

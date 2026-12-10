@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":10.81,"west":4.19,"north":10.82,"east":4.2},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8026160726",10.8149,4.19329,"BHC","amenity/health_post"],["way/450572805",10.81529,4.19489,"36.6","amenity/pharmacy"]]}

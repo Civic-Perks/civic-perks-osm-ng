@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":10.38,"west":11.69,"north":10.39,"east":11.7},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/837880632",10.3828,11.69446,"","amenity/hospital"],["node/3459909013",10.38393,11.69583,"Wuyo Health Centre","amenity/doctors"]]}

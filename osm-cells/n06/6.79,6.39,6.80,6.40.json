@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":6.79,"west":6.39,"north":6.8,"east":6.4},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/893032628",6.79978,6.39759,"Uromi Station","building/train_station"],["node/6252092455",6.79985,6.3975,"Uromi","public_transport/stop_position"]]}

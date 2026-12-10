@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":4.73,"west":6.85,"north":4.74,"east":6.86},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7137605309",4.7371,6.85497,"","amenity/ferry_terminal"],["way/630980502",4.7395,6.85897,"General Hospital Area","amenity/hospital"]]}

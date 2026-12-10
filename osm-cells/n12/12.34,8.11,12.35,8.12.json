@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":12.34,"west":8.11,"north":12.35,"east":8.12},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2929399562",12.34582,8.11025,"Danzabua Primary Health Centre","amenity/hospital"],["way/289391523",12.34584,8.11024,"","amenity/hospital"]]}

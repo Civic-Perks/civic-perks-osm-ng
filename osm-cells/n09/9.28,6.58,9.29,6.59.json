@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":9.28,"west":6.58,"north":9.29,"east":6.59},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8429902739",9.289,6.58468,"","amenity/hospital"],["way/583523473",9.28944,6.58402,"Lucky Clinic","amenity/health_post"]]}
