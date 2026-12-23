@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "NG",
+  "name": "Nigeria"
+ },
+ "at": "2026-12-23T20:06:35Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 1538,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 1538,
+   "bytes": 129955,
+   "south": 4.3041,
+   "north": 13.4139
+  }
+ ],
+ "bytes": 129955,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 14,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 14,
+    "bytes": 3516
+   }
+  ],
+  "bytes": 3516,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

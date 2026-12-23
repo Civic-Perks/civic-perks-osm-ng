@@ -4,8 +4,9 @@ The named places and the cities of **Nigeria** (NG), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 91,342 places in 7 part(s) of this repository
+- 91,333 places in 7 part(s) of this repository
 - 22,965 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 1,538 transport stops and 14 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -498,7 +499,7 @@ The cities and towns this repository names — **77 cities**, **893 towns** and 
 | Ilobu | town | 7.8408 | 4.4854 |
 | Imepe | town | 6.8132 | 3.9137 |
 | Inana | town | 10.9857 | 5.3978 |
-| Inisa | town | 7.9851 | 4.6456 |
+| Inisa | town | 7.9851 | 4.6455 |
 | Ipapo | town | 8.1313 | 3.5104 |
 | Iperu | town | 6.9117 | 3.6644 |
 | Ipetumodu | town | 7.5206 | 4.4446 |
@@ -748,7 +749,7 @@ The cities and towns this repository names — **77 cities**, **893 towns** and 
 | Oji River | town | 6.2545 | 7.2693 |
 | Ojo | town | 6.4643 | 3.1902 |
 | Ojoto | town | 6.0579 | 6.8626 |
-| Oju | town | 6.8709 | 8.4219 |
+| Oju | town | 6.8709 | 8.4218 |
 | Okada | town | 6.7327 | 5.3899 |
 | Oke Agbe | town | 7.6416 | 5.7610 |
 | Oke Igbira | town | 7.8133 | 5.5641 |
